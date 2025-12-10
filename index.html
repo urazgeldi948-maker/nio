@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Createx Courses</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo"><img src="./HomePage/homelogo.png" alt=""></div>
+
+        <nav class="nav">
+            <a href="./index.html">About Us</a>
+            <a href="./courses.html">Courses</a>
+            <a href="./Event/Event.html">Events</a>
+            <a href="./blog/bolg.html">Blog</a>
+            <a href="./contact/contact.html">Contacts</a>
+        </nav>
+
+        <div class="auth">
+            <button class="cta">Get consultation</button>
+            <button onclick="openSignIn()">Login</button>
+            <button onclick="openSignUp()">Register</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-left">
+
+            <img class="play-btn" id="showreelBtn" src="./HomePage/hometube.png" alt="">
+            <span class="play-text">Play showreel</span>
+
+            <h1>
+                Enjoy studying <br>
+                with Createx <br>
+                Online Courses
+            </h1>
+
+            <div class="actions">
+                <button class="about-btn">About us</button>
+                <button class="explore-btn">Explore courses</button>
+            </div>
+
+            <div class="stats">
+                <div><strong>1200</strong><span>Students graduated</span></div>
+                <div><strong>84</strong><span>Completed courses</span></div>
+                <div><strong>16</strong><span>Qualified tutors</span></div>
+                <div><strong>5</strong><span>Years of experience</span></div>
+            </div>
+        </div>
+
+        <div class="hero-right">
+            <img src="./HomePage/homeman.png" alt="Illustration">
+        </div>
+    </section>
+
+    <section class="why-createx">
+        <div class="why-container">
+
+            <div class="why-image">
+                <img src="./HomePage/homegirl.png" alt="Girl studying">
+            </div>
+
+            <div class="why-text">
+                <h4 class="small-title">WHO WE ARE</h4>
+                <h2 class="why-title">Why Createx?</h2>
+
+                <ul class="why-list">
+                    <li>✔ A fermentum in morbi pretium aliquam adipiscing donec tempus.</li>
+                    <li>✔ Vulputate placerat amet pulvinar lorem nisl.</li>
+                    <li>✔ Consequat feugiat habitant gravida quisque elit bibendum id adipiscing sed.</li>
+                    <li>✔ Etiam duis lobortis in fames ultrices commodo nibh.</li>
+                    <li>✔ Tincidunt sagittis neque sem ac eget.</li>
+                    <li>✔ Ultricies amet justo et eget quisque purus vulputate dapibus tortor.</li>
+                </ul>
+
+                <button class="learn-more-btn">More about us</button>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <section class="courses">
+        <div class="courses-header">
+            <div>
+                <h4 class="small-title">READY TO LEARN?</h4>
+                <h2 class="courses-title">Featured Courses</h2>
+            </div>
+
+            <a href="#" class="view-all">View all courses</a>
+        </div>
+        <div class="courses-grid">
+            <div class="course-card">
+                <img src="./HomePage/100.png" alt="">
+                <span class="tag marketing">Marketing</span>
+                <h3>The Ultimate Google Ads Training Course</h3>
+                <p class="author">$100 | by Jerome Bell</p>
+            </div>
+
+            <div class="course-card">
+                <img src="./HomePage/480.png" alt="">
+                <span class="tag management">Management</span>
+                <h3>Product Management Fundamentals</h3>
+                <p class="author">$480 | by Marvin McKinney</p>
+            </div>
+
+            <div class="course-card">
+                <img src="./HomePage/200.png" alt="">
+                <span class="tag hr">HR</span>
+                <h3>HR Management and Analytics</h3>
+                <p class="author">$200 | by Leslie Alexander</p>
+            </div>
+
+            <div class="course-card">
+                <img src="./HomePage/530.png" alt="">
+                <span class="tag pr">PR & Brand</span>
+                <h3>Brand Management & PR Communications</h3>
+                <p class="author">$530 | by Kristin Watson</p>
+            </div>
+
+            <div class="course-card">
+                <img src="./HomePage/400.png" alt="">
+                <span class="tag business">Management</span>
+                <h3>Business Development Management</h3>
+                <p class="author">$400 | by Dianne Russell</p>
+            </div>
+
+            <div class="course-card">
+                <img src="./HomePage/500.png" alt="">
+                <span class="tag design">Design</span>
+                <h3>Graphic Design Basic</h3>
+                <p class="author">$500 | by Guy Hawkins</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="benefits">
+        <div class="container">
+
+            <p class="subtitle">OUR BENEFITS</p>
+            <h2 class="title">That’s how we do it</h2>
+
+            <div class="tabs">
+                <button class="tab active" data-tab="1">⭐ Experienced Tutors</button>
+                <button class="tab" data-tab="2">💬 Feedback & Support</button>
+                <button class="tab" data-tab="3">📚 24/7 Online Library</button>
+                <button class="tab" data-tab="4">👥 Community</button>
+            </div>
+
+            <div class="content">
+
+                <div class="text active" data-content="1">
+                    <h3>Only practicing tutors</h3>
+                    <p>
+                        Urna nisi, arcu cras nunc. Aenean quam est lobortis mi non fames dictum suspendisse. Morbi
+                        mauris cras massa ut dolor quis sociis mollis augue. Nunc, sodales tortor sit diam mi amet
+                        massa. Fermentum diam diam sociis vestibulum. Nulla nisl accumsan, id dignissim massa ut amet.
+                        Amet enim, nisi tempus vehicula.
+                    </p>
+                </div>
+
+                <div class="text" data-content="2">
+                    <h3>Always in touch</h3>
+                    <p>
+                        We provide constant mentor support and weekly feedback sessions to help
+                        you grow faster and fix mistakes.
+                    </p>
+                </div>
+
+                <div class="text" data-content="3">
+                    <h3>Unlimited access</h3>
+                    <p>
+                        All materials, lessons, and updates are available 24/7 in your personal cabinet.
+                    </p>
+                </div>
+
+                <div class="text" data-content="4">
+                    <h3>Strong student community</h3>
+                    <p>
+                        Join private chats, meetups, and work together with other students.
+                    </p>
+                </div>
+
+                <div class="image">
+                    <img src="./HomePage/homelearn.png" alt="Illustration">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="events">
+        <div class="container">
+
+            <p class="events-subtitle">OUR EVENTS</p>
+            <h2 class="events-title">Lectures & workshops</h2>
+
+            <div class="events-list">
+
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="day">05</span>
+                        <div>
+                            <p class="month">August</p>
+                            <p class="time">11:00 – 14:00</p>
+                        </div>
+                    </div>
+
+                    <div class="event-info">
+                        <h3>Formation of the organizational structure of the company in the face of uncertainty.</h3>
+                        <p>Online master-class</p>
+                    </div>
+
+                    <a href="#" class="event-btn outline">View more</a>
+                </div>
+
+                <div class="event-card active">
+                    <div class="event-date">
+                        <span class="day">24</span>
+                        <div>
+                            <p class="month">July</p>
+                            <p class="time">11:00 – 12:30</p>
+                        </div>
+                    </div>
+
+                    <div class="event-info">
+                        <h3>Building a customer service department. Best Practices.</h3>
+                        <p>Online lecture</p>
+                    </div>
+
+                    <a href="#" class="event-btn filled">View more</a>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="day">16</span>
+                        <div>
+                            <p class="month">July</p>
+                            <p class="time">10:00 – 13:00</p>
+                        </div>
+                    </div>
+
+                    <div class="event-info">
+                        <h3>How to apply methods of speculative design in practice. Worldbuilding prototyping.</h3>
+                        <p>Online workshop</p>
+                    </div>
+
+                    <a href="#" class="event-btn outline">View more</a>
+                </div>
+
+            </div>
+
+            <div class="events-bottom">
+                <p>Do you want more?</p>
+                <a href="#" class="explore-btn">Explore all events</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="certificate">
+        <div class="container certificate-grid">
+            <div class="certificate-text">
+                <span class="small-title">CREATEX CERTIFICATE</span>
+                <h2>Your expertise will be confirmed</h2>
+                <p>
+                    We are accredited by international professional organizations and institutes:
+                </p>
+
+                <div class="certificate-logos">
+                    <img src="./HomePage/Delmar.png" alt="">
+                    <img src="./HomePage/sentinal.png" alt="">
+                    <img src="./HomePage/national.png" alt="">
+                </div>
+            </div>
+
+            <div class="certificate-img">
+                <img src="./HomePage/certificate.png" alt="Certificate">
+            </div>
+        </div>
+    </section>
+
+    <section class="team">
+        <div class="container">
+            <span class="small-title center">BEST TUTORS ARE ALL HERE</span>
+            <h2 class="center">Meet our team</h2>
+
+            <div class="team-grid">
+                <div class="team-card">
+                    <img src="./HomePage/400.png">
+                    <h4>Dianne Russell</h4>
+                    <p>Founder and CEO</p>
+                </div>
+
+                <div class="team-card">
+                    <img src="./HomePage/100.png">
+                    <h4>Jerome Bell</h4>
+                    <p>Founder and Program Director</p>
+                </div>
+
+                <div class="team-card">
+                    <img src="./HomePage/530.png">
+                    <h4>Kristin Watson</h4>
+                    <p>Marketing Curator</p>
+                </div>
+
+                <div class="team-card">
+                    <img src="./HomePage/480.png">
+                    <h4>Marvin McKinney</h4>
+                    <p>Design Curator</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <span class="small-title center">TESTIMONIALS</span>
+            <h2 class="center">What our students say</h2>
+
+            <div class="testimonial-wrapper">
+
+                <button class="testimonial-btn prev">←</button>
+
+                <div class="testimonial-box">
+                    <p class="testimonial-text" id="testimonial-text">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Pellentesque placerat at nulla id feugiat.
+                    </p>
+
+                    <div class="testimonial-user">
+                        <img src="./HomePage/Elena.png" id="testimonial-img">
+                        <div>
+                            <strong id="testimonial-name">Eleanor Pena</strong>
+                            <span id="testimonial-position">Position, Course</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="testimonial-btn next">→</button>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="blog">
+        <div class="container">
+
+            <div class="blog-header">
+                <div>
+                    <p class="blog-subtitle">OUR BLOG</p>
+                    <h2 class="blog-title">Latest posts</h2>
+                </div>
+
+                <a href="#" class="blog-btn">Go to blog</a>
+            </div>
+
+            <div class="blog-grid">
+
+                <!-- Card 1 -->
+                <div class="blog-card podcast">
+
+
+                    <div class="blog-image blue">
+                        <img src="./HomePage/homepodcast.png" alt="">
+                    </div>
+
+                    <div class="blog-meta">
+                        <span>Marketing</span>
+                        <span>September 4, 2020</span>
+                        <span>36 min</span>
+                    </div>
+
+                    <h3>What is traffic arbitrage and does it really make money?</h3>
+                    <p>
+                        Pharetra, ullamcorper iaculis viverra parturient sed id sed.
+                        Convallis proin dignissim lacus, purus gravida...
+                    </p>
+
+                    <a href="#" class="blog-link">Listen →</a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="blog-card video">
+
+
+                    <div class="blog-image green">
+                        <img src="./HomePage/Video.png" alt="">
+                    </div>
+
+                    <div class="blog-meta">
+                        <span>Management</span>
+                        <span>August 25, 2020</span>
+                        <span>45 min</span>
+                    </div>
+
+                    <h3>What to do and who to talk to if you want to get feedback on the product</h3>
+                    <p>
+                        Neque a, senectus consectetur odio in aliquet nec eu.
+                        Ultricies ac nibh urna in sagittis faucibus...
+                    </p>
+
+                    <a href="#" class="blog-link">Watch →</a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="blog-card article">
+
+
+                    <div class="blog-image yellow">
+                        <img src="./HomePage/Article.png" alt="">
+                    </div>
+
+                    <div class="blog-meta">
+                        <span>Design</span>
+                        <span>August 8, 2020</span>
+                    </div>
+
+                    <h3>Should you choose a creative profession if you are attracted to creativity?</h3>
+                    <p>
+                        Curabitur nisl tincidunt eros venenatis vestibulum ac
+                        placerat. Tortor, viverra sed vulputate ultrices...
+                    </p>
+
+                    <a href="#" class="blog-link">Read →</a>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ✅ SUBSCRIBE -->
+    <section class="subscribe">
+  <div class="container subscribe-wrapper">
+
+    <!-- Левая картинка -->
+    <img src="./HomePage/PARTY.png" class="subscribe-img left" alt="left decor">
+
+    <!-- Центр (то, что ты уже сделал) -->
+    <div class="subscribe-content">
+      <span class="small-title">DON'T MISS ANYTHING</span>
+      <h2>Subscribe to the Createx School announcements</h2>
+
+      <form class="subscribe-form">
+        <input type="email" placeholder="Your working email">
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+
+    <!-- Правая картинка -->
+    <img src="./HomePage/PARTY.png" class="subscribe-img right" alt="right decor">
+
+  </div>
+</section>
+
+
+    <footer class="footer">
+        <div class="container footer-grid">
+
+            <!-- LOGO (обёртка закрыта корректно) -->
+            <div class="footer-col logo-col">
+                <img src="./HomePage/homelogo.png" alt="" class="footer-logo">
+                <p class="footer-text">
+                    Createx Online School is a leader in online studying. We have lots of
+                    courses and programs from the main market experts.
+                </p>
+
+                <div class="socials">
+                    <a href="https://www.youtube.com" target="_blank" class="social youtube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                    <a href="https://www.facebook.com" target="_blank" class="social facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="https://www.twitter.com" target="_blank" class="social twitter">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com" target="_blank" class="social instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com" target="_blank" class="social linkedin">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div> <!-- <- ЭТО ОБЯЗАТЕЛЬНО: закрыли логотипный блок -->
+
+            <!-- SITE MAP -->
+            <div class="footer-col">
+                <h4>SITE MAP</h4>
+                <a href="#">About Us</a>
+                <a href="#">Courses</a>
+                <a href="#">Events</a>
+                <a href="#">Blog</a>
+                <a href="#">Contacts</a>
+            </div>
+
+            <!-- COURSES -->
+            <div class="footer-col">
+                <h4>COURSES</h4>
+                <a href="#">Marketing</a>
+                <a href="#">Management</a>
+                <a href="#">HR & Recruiting</a>
+                <a href="#">Design</a>
+                <a href="#">Development</a>
+            </div>
+
+            <!-- CONTACT -->
+            <div class="footer-col">
+                <h4>CONTACT US</h4>
+                <p>📞 (405) 555-0128</p>
+                <p>✉️ hello@createx.com</p>
+            </div>
+
+            <!-- NEWSLETTER -->
+            <div class="footer-col">
+                <h4>SIGN UP TO OUR NEWSLETTER</h4>
+                <input type="email" class="footer-input" placeholder="Email address">
+                <p class="small-text">*Subscribe to our newsletter to receive communications.</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© All rights reserved. Made with ❤️ by Createx Studio</p>
+            <a href="#" class="go-top">GO TO TOP</a>
+        </div>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+    <script>
+        const testimonials = [
+            {
+                text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque placerat at nulla id feugiat.",
+                name: "Eleanor Pena",
+                position: "Student, Design Course",
+                img: "./HomePage/Elena.png"
+            },
+            {
+                text: "This platform completely changed my career. The mentors are amazing!",
+                name: "Jacob Jones",
+                position: "Student, IT Course",
+                img: "./HomePage/Elena.png"
+            },
+            {
+                text: "Very clear lessons, great support and powerful practice tasks.",
+                name: "Courtney Henry",
+                position: "Student, Marketing Course",
+                img: "./HomePage/Elena.png"
+            }
+        ];
+
+        let index = 0;
+
+        const text = document.getElementById("testimonial-text");
+        const name = document.getElementById("testimonial-name");
+        const position = document.getElementById("testimonial-position");
+        const img = document.getElementById("testimonial-img");
+
+        document.querySelector(".next").addEventListener("click", () => {
+            index = (index + 1) % testimonials.length;
+            updateTestimonial();
+        });
+
+        document.querySelector(".prev").addEventListener("click", () => {
+            index = (index - 1 + testimonials.length) % testimonials.length;
+            updateTestimonial();
+        });
+
+        function updateTestimonial() {
+            text.textContent = testimonials[index].text;
+            name.textContent = testimonials[index].name;
+            position.textContent = testimonials[index].position;
+            img.src = testimonials[index].img;
+        }
+    </script>
+
+<!-- SIGN IN MODAL -->
+<div class="modal-overlay" id="signInModal">
+  <div class="modal">
+    <button class="close-btn" onclick="closeSignIn()">×</button>
+
+    <h2>Sign in</h2>
+    <p class="modal-desc">
+      Sign in to your account using email and password provided during registration.
+    </p>
+
+    <form id="signInForm">
+      <label>Email</label>
+      <input type="email" placeholder="Your working email" required>
+
+      <label>Password</label>
+      <div class="password-box">
+        <input type="password" id="passwordInput" placeholder="Enter password" required>
+        <span onclick="togglePassword()">👁</span>
+      </div>
+
+      <div class="modal-options">
+        <label>
+          <input type="checkbox" checked> Keep me signed in
+        </label>
+        <a href="#">Forgot password?</a>
+      </div>
+
+      <button type="submit" class="modal-btn">Sign in</button>
+    </form>
+
+    <p class="modal-footer">
+      Don't have an account? <a href="#">Sign up</a>
+    </p>
+
+    <div class="social-login">
+      <p>Or sign in with</p>
+      <div class="social-icons">
+        <span>f</span>
+        <span>G</span>
+        <span>in</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SIGN UP MODAL -->
+<div class="modal-overlay" id="signUpModal">
+  <div class="modal">
+    <button class="close-btn" onclick="closeSignUp()">×</button>
+
+    <h2>Sign up</h2>
+    <p class="modal-desc">
+      Registration takes less than a minute but gives you full control over your studying.
+    </p>
+
+    <form id="signUpForm">
+      <label>Full Name</label>
+      <input type="text" placeholder="Your full name" required>
+
+      <label>Email</label>
+      <input type="email" placeholder="Your working email" required>
+
+      <label>Password</label>
+      <div class="password-box">
+        <input type="password" id="signUpPassword" placeholder="Enter password" required>
+        <span onclick="toggleSignUpPassword()">👁</span>
+      </div>
+
+      <label>Confirm Password</label>
+      <div class="password-box">
+        <input type="password" id="signUpConfirm" placeholder="Confirm password" required>
+        <span onclick="toggleSignUpConfirm()">👁</span>
+      </div>
+
+      <div class="modal-options">
+        <label>
+          <input type="checkbox" checked> Remember me
+        </label>
+      </div>
+
+      <button type="submit" class="modal-btn">Sign up</button>
+    </form>
+
+    <p class="modal-footer">
+      Already have an account? 
+      <a href="#" onclick="switchToSignIn()">Sign in</a>
+    </p>
+
+    <div class="social-login">
+      <p>Or sign up with</p>
+      <div class="social-icons">
+        <span>f</span>
+        <span>G</span>
+        <span>in</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+</body>
+
+</html>
